@@ -1,5 +1,57 @@
 [
  {
+  "oe": "0D5398009",
+  "factory": "7298-100001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009-audi-transmission-oil-pan"
+ },
+ {
+  "oe": "0D5398009A",
+  "factory": "7298-110001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009a-audi-transmission-oil-pan"
+ },
+ {
+  "oe": "0D5398009B",
+  "factory": "7298-120001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009b-audi-transmission-oil-pan"
+ },
+ {
+  "oe": "0D5398009C",
+  "factory": "7298-240001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009c-audi-transmission-oil-pan"
+ },
+ {
   "oe": "1S7G-6K272-AE",
   "factory": "7273-00000e",
   "category": "气门室盖",
@@ -3900,6 +3952,19 @@
   "product_url": "https://hyxautoparts.com/p/9c3z-19g490-e-ford-lincoln-parking-reverse-camera"
  },
  {
+  "oe": "9G132102500",
+  "factory": "7298-050001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Porsche",
+  "model_zh": "保时捷 变速箱油底壳总成",
+  "model_en": "Porsche Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/9g132102500-porsche-transmission-oil-pan"
+ },
+ {
   "oe": "9P2-6K271-AA-B",
   "factory": "7280-380001",
   "category": "气门室盖",
@@ -4483,6 +4548,32 @@
   "moq": 10,
   "price_ref_cny": 160,
   "product_url": "https://hyxautoparts.com/p/394002gta0-hyundai-kia-geely-turbocharger-actuator"
+ },
+ {
+  "oe": "35303-B1010",
+  "factory": "7903-008001.1",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Toyota",
+  "model_zh": "丰田 变速箱油滤网",
+  "model_en": "Toyota Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/35303-b1010-toyota-transmission-filter"
+ },
+ {
+  "oe": "35303-BZ020",
+  "factory": "7903-009001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Toyota",
+  "model_zh": "丰田 变速箱油滤网 VELOZ / YARIS / VIOS / YARISATIV",
+  "model_en": "Toyota Transmission Filter VELOZ / YARIS / VIOS / YARISATIV",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/35303-bz020-toyota-transmission-filter"
  },
  {
   "oe": "39400-2B250",
@@ -11531,6 +11622,19 @@
   "product_url": "https://hyxautoparts.com/p/92068243-buick-valve-cover"
  },
  {
+  "oe": "12705663",
+  "factory": "7901-006000",
+  "category": "后油封盖",
+  "category_en": "Rear Engine Cover",
+  "brand": "Cadillac / Chevrolet",
+  "model_zh": "凯迪拉克/雪佛兰 后油封盖",
+  "model_en": "Cadillac / Chevrolet Rear Engine Cover",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/12705663-cadillac-chevrolet-rear-engine-cover"
+ },
+ {
   "oe": "12735956",
   "factory": "DSD20A-02",
   "category": "涡轮增压器执行器",
@@ -12010,6 +12114,45 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/f01r00za28-chevrolet-buick-turbocharger-actuator"
+ },
+ {
+  "oe": "24236517",
+  "factory": "7903-005001",
+  "category": "机油滤清器",
+  "category_en": "Oil Filter",
+  "brand": "Cadillac / Chevrolet",
+  "model_zh": "凯迪拉克/雪佛兰 机油滤清器",
+  "model_en": "Cadillac / Chevrolet Oil Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24236517-cadillac-chevrolet-oil-filter"
+ },
+ {
+  "oe": "24291343",
+  "factory": "7298-230001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Cadillac / Chevrolet",
+  "model_zh": "凯迪拉克/雪佛兰 变速箱油滤网",
+  "model_en": "Cadillac / Chevrolet Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24291343-cadillac-chevrolet-transmission-filter"
+ },
+ {
+  "oe": "24294355",
+  "factory": "7903-002002",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Cadillac / Chevrolet",
+  "model_zh": "凯迪拉克/雪佛兰 变速箱油滤网",
+  "model_en": "Cadillac / Chevrolet Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24294355-cadillac-chevrolet-transmission-filter"
  },
  {
   "oe": "25192208",
@@ -12818,6 +12961,19 @@
   "product_url": "https://hyxautoparts.com/p/6nw009550-audi-turbocharger-actuator-437"
  },
  {
+  "oe": "68018555AA",
+  "factory": "7903-008001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Dodge / Chrysler",
+  "model_zh": "道奇/克莱斯勒 变速箱油滤网",
+  "model_en": "Dodge / Chrysler Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/68018555aa-dodge-chrysler-transmission-filter"
+ },
+ {
   "oe": "68044906AB",
   "factory": "2TH016",
   "category": "尾门拉手摄像头",
@@ -13520,6 +13676,19 @@
   "product_url": "https://hyxautoparts.com/p/96473698-buick-valve-cover"
  },
  {
+  "oe": "110329809",
+  "factory": "7298-110001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009a-audi-transmission-oil-pan"
+ },
+ {
   "oe": "209008746",
   "factory": "2XF028",
   "category": "倒车摄像头",
@@ -13715,6 +13884,19 @@
   "product_url": "https://hyxautoparts.com/p/gtc1244vz-volvo-turbocharger-actuator"
  },
  {
+  "oe": "1103298006",
+  "factory": "7298-100001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009-audi-transmission-oil-pan"
+ },
+ {
   "oe": "2063050651",
   "factory": "DSDM-021",
   "category": "涡轮增压器执行器",
@@ -13728,6 +13910,19 @@
   "product_url": "https://hyxautoparts.com/p/bv35-opel-turbocharger-actuator"
  },
  {
+  "oe": "2122770295",
+  "factory": "7990-021001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油滤网",
+  "model_en": "Mercedes-Benz Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/2122770295-mercedes-benz-transmission-filter"
+ },
+ {
   "oe": "5511700497",
   "factory": "DSD10C",
   "category": "涡轮增压器执行器",
@@ -13739,6 +13934,19 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/f01rb0zb55-geely-turbocharger-actuator"
+ },
+ {
+  "oe": "7252703707",
+  "factory": "7298-000001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油底壳总成",
+  "model_en": "Mercedes-Benz Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/7252703707-mercedes-benz-transmission-oil-pan"
  },
  {
   "oe": "7535560002",
@@ -14129,6 +14337,58 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/04e145725cl-volkswagen-turbocharger-actuator"
+ },
+ {
+  "oe": "24117571217",
+  "factory": "7298-020001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "BMW",
+  "model_zh": "宝马 变速箱油底壳总成",
+  "model_en": "BMW Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24117571217-bmw-transmission-oil-pan"
+ },
+ {
+  "oe": "24117571227",
+  "factory": "7298-030001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Land Rover",
+  "model_zh": "路虎 变速箱油底壳总成",
+  "model_en": "Land Rover Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24117571227-land-rover-transmission-oil-pan"
+ },
+ {
+  "oe": "24118632189",
+  "factory": "7298-080001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "BMW",
+  "model_zh": "宝马 变速箱油底壳总成",
+  "model_en": "BMW Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24118632189-bmw-transmission-oil-pan"
+ },
+ {
+  "oe": "24152333907",
+  "factory": "7298-020001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "BMW",
+  "model_zh": "宝马 变速箱油底壳总成",
+  "model_en": "BMW Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/24117571217-bmw-transmission-oil-pan"
  },
  {
   "oe": "53039700268/373/341/339/231",
@@ -14924,6 +15184,45 @@
   "product_url": "https://hyxautoparts.com/p/59001107674-mercedes-benz-turbocharger-actuator"
  },
  {
+  "oe": "A1402770095",
+  "factory": "7298-250001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油滤网",
+  "model_en": "Mercedes-Benz Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a1402770095-mercedes-benz-transmission-filter"
+ },
+ {
+  "oe": "A2222772000",
+  "factory": "7298-180001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油滤网",
+  "model_en": "Mercedes-Benz Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a2222772800-mercedes-benz-transmission-filter"
+ },
+ {
+  "oe": "A2222772800",
+  "factory": "7298-180001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油滤网",
+  "model_en": "Mercedes-Benz Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a2222772800-mercedes-benz-transmission-filter"
+ },
+ {
   "oe": "A6460900080",
   "factory": "DSD06M",
   "category": "涡轮增压器执行器",
@@ -14961,6 +15260,32 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/a6719900095-hyundai-kia-ssangyong-turbocharger-actuator"
+ },
+ {
+  "oe": "A7252701518",
+  "factory": "7298-290001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油底壳总成",
+  "model_en": "Mercedes-Benz Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a7252701518-mercedes-benz-transmission-oil-pan"
+ },
+ {
+  "oe": "A7252703114",
+  "factory": "7298-130001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 变速箱油底壳总成",
+  "model_en": "Mercedes-Benz Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a7252703114-mercedes-benz-transmission-oil-pan"
  },
  {
   "oe": "AG1Z-19G490-D",
@@ -17433,6 +17758,19 @@
   "product_url": "https://hyxautoparts.com/p/835556-0100-ford-jmc-turbocharger-actuator"
  },
  {
+  "oe": "L1MZ7A098A",
+  "factory": "7298-260001",
+  "category": "变速箱油滤网",
+  "category_en": "Transmission Filter",
+  "brand": "Ford",
+  "model_zh": "福特 变速箱油滤网",
+  "model_en": "Ford Transmission Filter",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/l1mz7a098a-ford-transmission-filter"
+ },
+ {
   "oe": "L3G6-10-210C",
   "factory": "7280-15000C",
   "category": "气门室盖",
@@ -18016,6 +18354,19 @@
   "moq": 10,
   "price_ref_cny": 85,
   "product_url": "https://hyxautoparts.com/p/nk4z-19g490-a-ford-lincoln-parking-reverse-camera"
+ },
+ {
+  "oe": "PAB398009",
+  "factory": "7298-110001",
+  "category": "变速箱油底壳总成",
+  "category_en": "Transmission Oil Pan Assembly",
+  "brand": "Audi",
+  "model_zh": "奥迪 变速箱油底壳总成",
+  "model_en": "Audi Transmission Oil Pan Assembly",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/0d5398009a-audi-transmission-oil-pan"
  },
  {
   "oe": "PC3T-19J220-BA",
