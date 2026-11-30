@@ -65,6 +65,34 @@ CATS = {
         "kw_zh": "进气歧管、进气总管、发动机进气歧管、进气道",
         "kw_en": "intake manifold, engine intake manifold, inlet manifold, air intake manifold",
     },
+    "transmission-oil-pan": {
+        "zh": "变速箱油底壳总成",
+        "en": "Transmission Oil Pan Assembly",
+        "slug": "transmission-oil-pan",
+        "kw_zh": "变速箱油底壳、变速箱油底壳总成、波箱油底壳、自动变速箱油底壳、变速箱油底壳带滤芯",
+        "kw_en": "transmission oil pan, automatic transmission oil pan, gearbox oil pan, transmission oil pan with filter, transmission sump",
+    },
+    "transmission-filter": {
+        "zh": "变速箱油滤网",
+        "en": "Transmission Filter",
+        "slug": "transmission-filter",
+        "kw_zh": "变速箱油滤网、波箱滤网、变速箱油过滤器、变速箱滤芯、自动变速箱滤网、变速箱滤网垫片套件",
+        "kw_en": "transmission filter, automatic transmission filter, gearbox filter, transmission oil filter element, transmission filter and gasket kit",
+    },
+    "oil-filter": {
+        "zh": "机油滤清器",
+        "en": "Oil Filter",
+        "slug": "oil-filter",
+        "kw_zh": "机油滤清器、机油滤芯、机滤、机油滤清器总成、发动机机油滤清器",
+        "kw_en": "oil filter, engine oil filter, oil filter assembly, engine oil filter element",
+    },
+    "rear-engine-cover": {
+        "zh": "后油封盖",
+        "en": "Rear Engine Cover",
+        "slug": "rear-engine-cover",
+        "kw_zh": "后油封盖、后发动机盖、后油封盖总成、发动机后盖、后盖油封",
+        "kw_en": "rear engine cover, rear oil seal cover, engine rear cover, rear cover with main seal",
+    },
 }
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
