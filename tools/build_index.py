@@ -93,6 +93,48 @@ CATS = {
         "kw_zh": "后油封盖、后发动机盖、后油封盖总成、发动机后盖、后盖油封",
         "kw_en": "rear engine cover, rear oil seal cover, engine rear cover, rear cover with main seal",
     },
+    "battery-cable": {
+        "zh": "电池线",
+        "en": "Battery Cable",
+        "slug": "battery-cable",
+        "kw_zh": "电池线、蓄电池线、电池正负极线、电瓶连接线、蓄电池极桩线、电池线束、电池电流传感器线",
+        "kw_en": "battery cable, battery terminal cable, battery positive negative cable, battery cable assembly, battery current sensor cable",
+    },
+    "temperature-sensor": {
+        "zh": "温度传感器",
+        "en": "Temperature Sensor",
+        "slug": "temperature-sensor",
+        "kw_zh": "温度传感器、感温探头、水温传感器、空调温度传感器、空气温度传感器、车内温度传感器",
+        "kw_en": "temperature sensor, coolant temp sensor, cabin temperature sensor, air temperature sensor, temp sensor",
+    },
+    "abs-wheel-speed-sensor": {
+        "zh": "ABS轮速传感器",
+        "en": "ABS Wheel Speed Sensor",
+        "slug": "abs-wheel-speed-sensor",
+        "kw_zh": "ABS轮速传感器、轮速传感器、ABS传感器、轮速感应器、前轴轮速传感器",
+        "kw_en": "abs wheel speed sensor, abs sensor, wheel speed sensor, front axle abs speed sensor",
+    },
+    "airbag-clock-spring": {
+        "zh": "气囊线圈",
+        "en": "Airbag Clock Spring",
+        "slug": "airbag-clock-spring",
+        "kw_zh": "气囊线圈、气囊螺旋电缆、方向盘游丝、时钟弹簧、气囊时钟弹簧、方向盘气囊线圈",
+        "kw_en": "airbag clock spring, spiral clock spring, steering wheel clock spring, airbag coil, spiral cable",
+    },
+    "map-sensor": {
+        "zh": "进气歧管绝对压力传感器",
+        "en": "Manifold Absolute Pressure Sensor",
+        "slug": "map-sensor",
+        "kw_zh": "进气歧管绝对压力传感器、MAP传感器、歧管压力传感器、绝对压力传感器、发动机压力传感器",
+        "kw_en": "manifold absolute pressure sensor, map sensor, manifold pressure sensor, absolute pressure sensor",
+    },
+    "camshaft-position-sensor": {
+        "zh": "偏心轴传感器",
+        "en": "Camshaft Position Sensor",
+        "slug": "camshaft-position-sensor",
+        "kw_zh": "偏心轴传感器、凸轮轴位置传感器、正时齿轮传感器、位置传感器、凸轮轴传感器",
+        "kw_en": "camshaft position sensor, eccentric shaft sensor, valve timing gear sensor, camshaft sensor",
+    },
 }
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
