@@ -14001,19 +14001,6 @@
   "product_url": "https://hyxautoparts.com/p/0d5398009-audi-transmission-oil-pan"
  },
  {
-  "oe": "1137527016",
-  "factory": "7303-020005",
-  "category": "偏心轴传感器",
-  "category_en": "Camshaft Position Sensor",
-  "brand": "BMW",
-  "model_zh": "宝马 偏心轴传感器",
-  "model_en": "BMW Camshaft Position Sensor",
-  "fitment": "",
-  "moq": 10,
-  "price_ref_cny": null,
-  "product_url": "https://hyxautoparts.com/p/1137527016-bmw-camshaft-position-sensor"
- },
- {
   "oe": "2063050651",
   "factory": "DSDM-021",
   "category": "涡轮增压器执行器",
@@ -14415,6 +14402,19 @@
   "moq": 10,
   "price_ref_cny": null,
   "product_url": "https://hyxautoparts.com/p/11127646555-peugeot-valve-cover"
+ },
+ {
+  "oe": "11377527016",
+  "factory": "7303-020005",
+  "category": "偏心轴传感器",
+  "category_en": "Camshaft Position Sensor",
+  "brand": "BMW",
+  "model_zh": "宝马 偏心轴传感器",
+  "model_en": "BMW Camshaft Position Sensor",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/11377527016-bmw-camshaft-position-sensor"
  },
  {
   "oe": "11658519476",

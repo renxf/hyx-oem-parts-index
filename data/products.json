@@ -26451,8 +26451,10 @@
   "series": "Buick / Chevrolet",
   "region": "American",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn581_1.jpg",
+  "images": [
+   "sy-b3/sn581_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26460,7 +26462,14 @@
   "fitment_group": "FG-noimg-row4",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/9066032-buick-chevrolet-battery-cable"
+  "page": "p/9066032-buick-chevrolet-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://rlsensor.com/productdetail/9066032%20Battery%20sensor%20544764491%20for%20Buick%20Excelle%20Auto%20Parts%20battery%20sensor.html"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 5,
@@ -26485,8 +26494,10 @@
   "series": "Ford",
   "region": "American",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn582_1.jpg",
+  "images": [
+   "sy-b3/sn582_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26496,7 +26507,11 @@
   "fitment_models": [],
   "page": "p/av6n-10c679bc-ford-battery-cable-582",
   "image_source": {
-   "note": "外网候选图被人工验收剔除: 客户表把 AV6N-10C679BC 分了「带插头/没插头」两个变体,这张是带插头那版的图,配到没插头行等于图不对件"
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://globalparts.co.uk"
+   ],
+   "note": "外网同款产品图"
   }
  },
  {
@@ -26565,8 +26580,10 @@
   "series": "Honda",
   "region": "Asian",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn584_1.jpg",
+  "images": [
+   "sy-b3/sn584_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26574,7 +26591,14 @@
   "fitment_group": "FG-noimg-row7",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/38920-tba-a02-honda-battery-cable"
+  "page": "p/38920-tba-a02-honda-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.madhornets.com"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 8,
@@ -26642,8 +26666,10 @@
   "series": "Land Rover",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn586_1.jpg",
+  "images": [
+   "sy-b3/sn586_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26651,7 +26677,14 @@
   "fitment_group": "FG-noimg-row9",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/lr038721-land-rover-battery-cable"
+  "page": "p/lr038721-land-rover-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.autohausaz.de"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 10,
@@ -26711,9 +26744,9 @@
   "series": "Ford",
   "region": "American",
   "moq": 10,
-  "image": "sy-b3/image1.png",
+  "image": "sy-b3/sn588_1.jpg",
   "images": [
-   "sy-b3/image1.png"
+   "sy-b3/sn588_1.jpg"
   ],
   "image_status": "ok",
   "all_images": [
@@ -26724,7 +26757,14 @@
   "fitment_group": "FG-image1.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/ds7t-10c652-ac-ford-battery-cable"
+  "page": "p/ds7t-10c652-ac-ford-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://globalparts.co.uk"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 12,
@@ -26827,8 +26867,10 @@
   "series": "Mercedes-Benz",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn591_1.jpg",
+  "images": [
+   "sy-b3/sn591_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26838,7 +26880,11 @@
   "fitment_models": [],
   "page": "p/a0009052702-mercedes-benz-battery-cable",
   "image_source": {
-   "note": "外网候选图被人工验收剔除: 图中间压着 YXLP AUTO PARTS 厂商大水印(抓图评分 18.6),按铁律不抹别人品牌水印 → 退回待补"
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://globalparts.co.uk"
+   ],
+   "note": "外网同款产品图"
   }
  },
  {
@@ -26898,8 +26944,10 @@
   "series": "Volvo",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn593_1.jpg",
+  "images": [
+   "sy-b3/sn593_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26907,7 +26955,14 @@
   "fitment_group": "FG-noimg-row16",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/31407114-volvo-battery-cable"
+  "page": "p/31407114-volvo-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.autohausaz.de"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 17,
@@ -26933,8 +26988,10 @@
   "series": "Toyota",
   "region": "Asian",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn594_1.jpg",
+  "images": [
+   "sy-b3/sn594_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26942,7 +26999,14 @@
   "fitment_group": "FG-noimg-row17",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/288500v020-toyota-battery-cable"
+  "page": "p/288500v020-toyota-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://rlsensor.com"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 18,
@@ -27038,8 +27102,10 @@
   "series": "BMW",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn597_1.jpg",
+  "images": [
+   "sy-b3/sn597_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -27048,7 +27114,14 @@
   "fitment_count": 1,
   "fitment_models": [],
   "stock_status": "out_of_stock",
-  "page": "p/16138485646-bmw-temperature-sensor"
+  "page": "p/16138485646-bmw-temperature-sensor",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://wolfautoparts.com/parts/fuel-pump-leak-detection-module-temp-sensor-16138485646-ps101642"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 21,
@@ -27074,8 +27147,10 @@
   "series": "Ford",
   "region": "American",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn598_1.jpg",
+  "images": [
+   "sy-b3/sn598_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -27083,7 +27158,14 @@
   "fitment_group": "FG-noimg-row21",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/bm5t8b506ab-ford-temperature-sensor"
+  "page": "p/bm5t8b506ab-ford-temperature-sensor",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://globalparts.co.uk/hvac-temperature-sensors/BM5T-8B506-AB/ford-focus-mk3-interior-air-temperature-sensor-control-unit-bm5t-8b506-ab"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 22,
@@ -27243,8 +27325,10 @@
   "series": "Land Rover / Jaguar",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn602_1.jpg",
+  "images": [
+   "sy-b3/sn602_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -27252,7 +27336,14 @@
   "fitment_group": "FG-noimg-row25",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/lr077148-land-rover-jaguar-manifold-absolute"
+  "page": "p/lr077148-land-rover-jaguar-manifold-absolute",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.jgs4x4.co.uk/manifold-absolute-pressure-map-sensor-for-discovery-4-5-range-rover-l405-range-rover-sport-l494-range-rover-velar-lr077148lr/"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 26,
@@ -27279,8 +27370,10 @@
   "series": "Land Rover / Jaguar",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn603_1.jpg",
+  "images": [
+   "sy-b3/sn603_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -27290,7 +27383,11 @@
   "fitment_models": [],
   "page": "p/lr019130-land-rover-jaguar-manifold-absolute",
   "image_source": {
-   "note": "外网候选图被人工验收剔除: 图上带 HITACHI / ASWOOD 厂商 logo + 顶部黑条(抓图评分 -20.9)→ 退回待补"
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.jgs4x4.co.uk/discovery-3-4-tdv6-manifold-absolute-pressure-map-sensor"
+   ],
+   "note": "外网同款产品图"
   }
  },
  {
@@ -27300,13 +27397,13 @@
   "oe_raw": "11 37 7 527 016",
   "note": "",
   "brand": "BMW",
-  "catalog_note": "客户表品牌栏空、件号写成「11 37 7 527 016」;宝马官方商城 OE 11 37 7 527 016 = Eccentric shaft (valve timing gear) sensor偏心轴/正时齿轮传感器,另适用劳斯莱斯与 MINI",
+  "catalog_note": "客户表品牌栏空、件号写成「11 37 7 527 016」;宝马官方商城 OE 11 37 7 527 016 = Eccentric shaft (valve timing gear) sensor偏心轴/正时齿轮传感器,另适用劳斯莱斯与 MINI ⚠️ 2026-12-01 更正:客户表写「11 37 7 527 016」,正确件号是 11377527016(11 位),v68.28 上错成 1137527016(10 位)已在本版改回(madhornets 商品页 / BMW UK 官方页均写 11377527016)",
   "sn": 604,
   "oe_list": [
-   "1137527016"
+   "11377527016"
   ],
   "oe_count": 1,
-  "oe": "1137527016",
+  "oe": "11377527016",
   "size": "",
   "weight": "",
   "name_zh": "宝马 偏心轴传感器",
@@ -27317,8 +27414,10 @@
   "series": "BMW",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "sy-b3/sn604_1.jpg",
+  "images": [
+   "sy-b3/sn604_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -27327,6 +27426,13 @@
   "fitment_count": 1,
   "fitment_models": [],
   "stock_status": "out_of_stock",
-  "page": "p/1137527016-bmw-camshaft-position-sensor"
+  "page": "p/11377527016-bmw-camshaft-position-sensor",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.madhornets.com/eccentric-shaft-sensor-11377527016-fit-for-bmw-1-series-e81-e87-e88-3-series-e90-e91-x-series-e83-2-0i"
+   ],
+   "note": "外网同款产品图"
+  }
  }
 ]

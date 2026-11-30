@@ -8,4 +8,4 @@
 
 | OE 号 | 工厂号 | 品牌 | 车型 | MOQ | 参考价 CNY | 产品页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `1137527016` | 7303-020005 | BMW | 宝马 偏心轴传感器 | 10 | — | [7303-020005](https://hyxautoparts.com/p/1137527016-bmw-camshaft-position-sensor) |
+| `11377527016` | 7303-020005 | BMW | 宝马 偏心轴传感器 | 10 | — | [7303-020005](https://hyxautoparts.com/p/11377527016-bmw-camshaft-position-sensor) |
