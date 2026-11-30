@@ -4576,6 +4576,32 @@
   "product_url": "https://hyxautoparts.com/p/35303-bz020-toyota-transmission-filter"
  },
  {
+  "oe": "38920-TBA-A02",
+  "factory": "7904-005001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Honda",
+  "model_zh": "本田 电池线",
+  "model_en": "Honda Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/38920-tba-a02-honda-battery-cable"
+ },
+ {
+  "oe": "38920-TR0-A02",
+  "factory": "7904-004001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Honda",
+  "model_zh": "本田 电池线",
+  "model_en": "Honda Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/38920-tr0-a02-honda-battery-cable"
+ },
+ {
   "oe": "39400-2B250",
   "factory": "DSD08A",
   "category": "涡轮增压器执行器",
@@ -5445,6 +5471,19 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/282312f750-suzuki-turbocharger-actuator"
+ },
+ {
+  "oe": "288500V020",
+  "factory": "7904-020001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Toyota",
+  "model_zh": "丰田 电池线",
+  "model_en": "Toyota Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/288500v020-toyota-battery-cable"
  },
  {
   "oe": "394002G730",
@@ -11609,6 +11648,19 @@
   "product_url": "https://hyxautoparts.com/p/6nw010430-01-bmw-toyota-turbocharger-actuator"
  },
  {
+  "oe": "9066032",
+  "factory": "7904-002001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Buick / Chevrolet",
+  "model_zh": "别克/雪佛兰 电池线",
+  "model_en": "Buick / Chevrolet Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/9066032-buick-chevrolet-battery-cable"
+ },
+ {
   "oe": "9206757",
   "factory": "7280-080003",
   "category": "气门室盖",
@@ -11841,6 +11893,19 @@
   "moq": 10,
   "price_ref_cny": 85,
   "product_url": "https://hyxautoparts.com/p/22790290-chevrolet-buick-cadillac-parking-reverse-camera"
+ },
+ {
+  "oe": "22926732",
+  "factory": "7904-006000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Buick / Chevrolet",
+  "model_zh": "别克/雪佛兰 电池线 科鲁兹 (15-18)",
+  "model_en": "Buick / Chevrolet Battery Cable Cruze (15-18)",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/22926732-buick-chevrolet-battery-cable"
  },
  {
   "oe": "23135306",
@@ -12181,6 +12246,19 @@
   "product_url": "https://hyxautoparts.com/p/26680808-chevrolet-buick-cadillac-parking-reverse-camera"
  },
  {
+  "oe": "26391088",
+  "factory": "7904-020001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Buick / Chevrolet",
+  "model_zh": "别克/雪佛兰 电池线",
+  "model_en": "Buick / Chevrolet Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/26391088-buick-chevrolet-battery-cable"
+ },
+ {
   "oe": "26426524",
   "factory": "2XF025",
   "category": "倒车摄像头",
@@ -12220,6 +12298,19 @@
   "product_url": "https://hyxautoparts.com/p/26691703-chevrolet-buick-cadillac-parking-reverse-camera"
  },
  {
+  "oe": "26694525",
+  "factory": "7904-009001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "SAIC GM",
+  "model_zh": "上汽通用 电池线",
+  "model_en": "SAIC GM Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/26694525-saic-gm-battery-cable"
+ },
+ {
   "oe": "31319642B",
   "factory": "7279-000002",
   "category": "气门室盖",
@@ -12244,6 +12335,19 @@
   "moq": 10,
   "price_ref_cny": null,
   "product_url": "https://hyxautoparts.com/p/31319643-volvo-valve-cover"
+ },
+ {
+  "oe": "31407114",
+  "factory": "7904-017000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Volvo",
+  "model_zh": "沃尔沃 电池线",
+  "model_en": "Volvo Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/31407114-volvo-battery-cable"
  },
  {
   "oe": "31480754",
@@ -13897,6 +14001,19 @@
   "product_url": "https://hyxautoparts.com/p/0d5398009-audi-transmission-oil-pan"
  },
  {
+  "oe": "1137527016",
+  "factory": "7303-020005",
+  "category": "偏心轴传感器",
+  "category_en": "Camshaft Position Sensor",
+  "brand": "BMW",
+  "model_zh": "宝马 偏心轴传感器",
+  "model_en": "BMW Camshaft Position Sensor",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/1137527016-bmw-camshaft-position-sensor"
+ },
+ {
   "oe": "2063050651",
   "factory": "DSDM-021",
   "category": "涡轮增压器执行器",
@@ -14337,6 +14454,19 @@
   "moq": 10,
   "price_ref_cny": 230,
   "product_url": "https://hyxautoparts.com/p/04e145725cl-volkswagen-turbocharger-actuator"
+ },
+ {
+  "oe": "16138485646",
+  "factory": "7303-100001",
+  "category": "温度传感器",
+  "category_en": "Temperature Sensor",
+  "brand": "BMW",
+  "model_zh": "宝马 温度传感器 泄漏诊断模块",
+  "model_en": "BMW Temperature Sensor 泄漏诊断模块",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/16138485646-bmw-temperature-sensor"
  },
  {
   "oe": "24117571217",
@@ -15080,6 +15210,19 @@
   "product_url": "https://hyxautoparts.com/p/f01rb0za90-great-wall-turbocharger-actuator"
  },
  {
+  "oe": "61219302358",
+  "factory": "7904-011000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "BMW",
+  "model_zh": "宝马 电池线 730",
+  "model_en": "BMW Battery Cable 730",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/61219302358-bmw-battery-cable"
+ },
+ {
   "oe": "604070120001",
   "factory": "DSD28",
   "category": "涡轮增压器执行器",
@@ -15171,6 +15314,19 @@
   "product_url": "https://hyxautoparts.com/p/a3c0175480000-nissan-venucia-turbocharger-actuator"
  },
  {
+  "oe": "A0009052702",
+  "factory": "7904-013000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 电池线 E 级 10-15",
+  "model_en": "Mercedes-Benz Battery Cable E Class 10-15",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a0009052702-mercedes-benz-battery-cable"
+ },
+ {
   "oe": "A1399060600",
   "factory": "DSD04H",
   "category": "涡轮增压器执行器",
@@ -15195,6 +15351,32 @@
   "moq": 10,
   "price_ref_cny": null,
   "product_url": "https://hyxautoparts.com/p/a1402770095-mercedes-benz-transmission-filter"
+ },
+ {
+  "oe": "A2215420718",
+  "factory": "7904-012001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 电池线 S 级 08-12",
+  "model_en": "Mercedes-Benz Battery Cable S Class 08-12",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a2215420718-mercedes-benz-battery-cable"
+ },
+ {
+  "oe": "A2219055700",
+  "factory": "7303-070001",
+  "category": "ABS轮速传感器",
+  "category_en": "ABS Wheel Speed Sensor",
+  "brand": "Mercedes-Benz",
+  "model_zh": "奔驰 ABS轮速传感器 前轴",
+  "model_en": "Mercedes-Benz ABS Wheel Speed Sensor 前轴",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/a2219055700-mercedes-benz-abs-wheel-speed-sensor"
  },
  {
   "oe": "A2222772000",
@@ -15340,6 +15522,32 @@
   "product_url": "https://hyxautoparts.com/p/al3t-19g490-ac-ford-lincoln-parking-reverse-camera"
  },
  {
+  "oe": "AV6N-10C679BC",
+  "factory": "7904-000000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Ford",
+  "model_zh": "福特 电池线 福克斯 FKS19 带插头",
+  "model_en": "Ford Battery Cable Focus FKS19 with plug",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/av6n-10c679bc-ford-battery-cable"
+ },
+ {
+  "oe": "AV6N-10C679BC",
+  "factory": "7904-003000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Ford",
+  "model_zh": "福特 电池线 福克斯 FKS12 没插头",
+  "model_en": "Ford Battery Cable Focus FKS12 without plug",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/av6n-10c679bc-ford-battery-cable-582"
+ },
+ {
   "oe": "BA1T-19G490-AD",
   "factory": "2FD039",
   "category": "倒车摄像头",
@@ -15468,6 +15676,19 @@
   "moq": 10,
   "price_ref_cny": 85,
   "product_url": "https://hyxautoparts.com/p/bl3z-19g490-b-ford-lincoln-parking-reverse-camera"
+ },
+ {
+  "oe": "BM5T8B506AB",
+  "factory": "7303-080001",
+  "category": "温度传感器",
+  "category_en": "Temperature Sensor",
+  "brand": "Ford",
+  "model_zh": "福特 温度传感器 空调/座舱",
+  "model_en": "Ford Temperature Sensor 空调 / 座舱",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/bm5t8b506ab-ford-temperature-sensor"
  },
  {
   "oe": "BM5Z-19G490-C",
@@ -15611,6 +15832,19 @@
   "moq": 10,
   "price_ref_cny": 160,
   "product_url": "https://hyxautoparts.com/p/bv43-audi-volkswagen-turbocharger-actuator"
+ },
+ {
+  "oe": "C2P19377",
+  "factory": "7990-016701",
+  "category": "进气歧管绝对压力传感器",
+  "category_en": "Manifold Absolute Pressure Sensor",
+  "brand": "Land Rover / Jaguar",
+  "model_zh": "路虎/捷豹 进气歧管绝对压力传感器",
+  "model_en": "Land Rover / Jaguar Manifold Absolute Pressure Sensor",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/lr019130-land-rover-jaguar-manifold-absolute"
  },
  {
   "oe": "C00046455",
@@ -15808,6 +16042,19 @@
   "product_url": "https://hyxautoparts.com/p/dm5z-19g490-a-ford-lincoln-parking-reverse-camera"
  },
  {
+  "oe": "DS7T-10C652-AC",
+  "factory": "7904-010001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Ford",
+  "model_zh": "福特 电池线 蒙迪欧",
+  "model_en": "Ford Battery Cable Mondeo",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/ds7t-10c652-ac-ford-battery-cable"
+ },
+ {
   "oe": "DS7T-19G490-DC",
   "factory": "2FD011",
   "category": "倒车摄像头",
@@ -15964,6 +16211,19 @@
   "product_url": "https://hyxautoparts.com/p/ed8t-19g490-aa-ford-lincoln-parking-reverse-camera"
  },
  {
+  "oe": "ED8T-14301AG",
+  "factory": "7904-001001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Ford",
+  "model_zh": "福特 电池线 福睿斯 FRS",
+  "model_en": "Ford Battery Cable Fusion FRS",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/ed8t-14301ag-ford-battery-cable"
+ },
+ {
   "oe": "EG1Z-19G490-A",
   "factory": "2FD008",
   "category": "倒车摄像头",
@@ -16066,6 +16326,19 @@
   "moq": 10,
   "price_ref_cny": 85,
   "product_url": "https://hyxautoparts.com/p/ep5z-19g490-a-ford-lincoln-parking-reverse-camera"
+ },
+ {
+  "oe": "EQ9T-14A664-DAW",
+  "factory": "7303-060001",
+  "category": "气囊线圈",
+  "category_en": "Airbag Clock Spring",
+  "brand": "Ford",
+  "model_zh": "福特 气囊线圈",
+  "model_en": "Ford Airbag Clock Spring",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/eq9t-14a664-daw-ford-airbag-clock-spring"
  },
  {
   "oe": "ES7T-19G490-AA",
@@ -16690,6 +16963,19 @@
   "moq": 10,
   "price_ref_cny": 85,
   "product_url": "https://hyxautoparts.com/p/fr3z-19g490-a-ford-lincoln-parking-reverse-camera"
+ },
+ {
+  "oe": "G1B519C734AA",
+  "factory": "7303-090001",
+  "category": "温度传感器",
+  "category_en": "Temperature Sensor",
+  "brand": "Ford",
+  "model_zh": "福特 温度传感器 车外空气",
+  "model_en": "Ford Temperature Sensor 车外空气",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/g1b519c734aa-ford-temperature-sensor"
  },
  {
   "oe": "G4D3-6K682-BD",
@@ -17732,6 +18018,19 @@
   "product_url": "https://hyxautoparts.com/p/kk1t-19j220-aa-ford-lincoln-parking-reverse-camera"
  },
  {
+  "oe": "KL3T10C652AA",
+  "factory": "7904-021001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Ford",
+  "model_zh": "福特 电池线",
+  "model_en": "Ford Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/kl3t10c652aa-ford-battery-cable"
+ },
+ {
   "oe": "KN36K682AB",
   "factory": "DSDM-015",
   "category": "涡轮增压器执行器",
@@ -17940,6 +18239,19 @@
   "product_url": "https://hyxautoparts.com/p/lr051835-land-rover-valve-cover"
  },
  {
+  "oe": "LR019130",
+  "factory": "7990-016701",
+  "category": "进气歧管绝对压力传感器",
+  "category_en": "Manifold Absolute Pressure Sensor",
+  "brand": "Land Rover / Jaguar",
+  "model_zh": "路虎/捷豹 进气歧管绝对压力传感器",
+  "model_en": "Land Rover / Jaguar Manifold Absolute Pressure Sensor",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/lr019130-land-rover-jaguar-manifold-absolute"
+ },
+ {
   "oe": "LR023777",
   "factory": "7279-000002",
   "category": "气门室盖",
@@ -18005,6 +18317,19 @@
   "product_url": "https://hyxautoparts.com/p/lr032724-land-rover-valve-cover"
  },
  {
+  "oe": "LR038721",
+  "factory": "7904-008001",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Land Rover",
+  "model_zh": "路虎 电池线",
+  "model_en": "Land Rover Battery Cable",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/lr038721-land-rover-battery-cable"
+ },
+ {
   "oe": "LR041443",
   "factory": "7280-010001",
   "category": "气门室盖",
@@ -18029,6 +18354,19 @@
   "moq": 10,
   "price_ref_cny": null,
   "product_url": "https://hyxautoparts.com/p/lr041685-land-rover-valve-cover"
+ },
+ {
+  "oe": "LR048601",
+  "factory": "7904-014000",
+  "category": "电池线",
+  "category_en": "Battery Cable",
+  "brand": "Land Rover",
+  "model_zh": "路虎 电池线 揽胜",
+  "model_en": "Land Rover Battery Cable Range Rover",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/lr048601-land-rover-battery-cable"
  },
  {
   "oe": "LR051835",
@@ -18107,6 +18445,19 @@
   "moq": 10,
   "price_ref_cny": null,
   "product_url": "https://hyxautoparts.com/p/lr074624-land-rover-valve-cover"
+ },
+ {
+  "oe": "LR077148",
+  "factory": "7990-015701",
+  "category": "进气歧管绝对压力传感器",
+  "category_en": "Manifold Absolute Pressure Sensor",
+  "brand": "Land Rover / Jaguar",
+  "model_zh": "路虎/捷豹 进气歧管绝对压力传感器",
+  "model_en": "Land Rover / Jaguar Manifold Absolute Pressure Sensor",
+  "fitment": "",
+  "moq": 10,
+  "price_ref_cny": null,
+  "product_url": "https://hyxautoparts.com/p/lr077148-land-rover-jaguar-manifold-absolute"
  },
  {
   "oe": "LR082283",
