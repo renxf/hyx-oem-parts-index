@@ -100,6 +100,13 @@ CATS = {
         "kw_zh": "电池线、蓄电池线、电池正负极线、电瓶连接线、蓄电池极桩线、电池线束、电池电流传感器线",
         "kw_en": "battery cable, battery terminal cable, battery positive negative cable, battery cable assembly, battery current sensor cable",
     },
+    "battery-current-sensor": {
+        "zh": "蓄电池电流传感器",
+        "en": "Battery Current Sensor",
+        "slug": "battery-current-sensor",
+        "kw_zh": "蓄电池电流传感器、电池电流传感器、电瓶电流传感器、蓄电池传感器、IBS 电流传感器、电池监控传感器",
+        "kw_en": "battery current sensor, IBS sensor, battery current sensor assy, battery monitoring sensor, charging current sensor",
+    },
     "temperature-sensor": {
         "zh": "温度传感器",
         "en": "Temperature Sensor",
