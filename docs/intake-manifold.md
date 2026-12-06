@@ -8,7 +8,7 @@
 
 | OE 号 | 工厂号 | 品牌 | 车型 | MOQ | 参考价 CNY | 产品页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `06E133109AR` | 7281-130001 | Audi | 奥迪 进气歧管 | 10 | — | [7281-130001](https://hyxautoparts.com/p/06e133109ar-audi-intake-manifold) |
-| `06E133110AF` | 7281-140001 | Audi | 奥迪 进气歧管 | 10 | — | [7281-140001](https://hyxautoparts.com/p/06e133110af-audi-intake-manifold) |
-| `AJ813415` | 7281-080001 | Jaguar | 捷豹 进气歧管 | 10 | — | [7281-080001](https://hyxautoparts.com/p/aj813415-jaguar-intake-manifold) |
-| `LR085939` | 7281-080001 | Jaguar | 捷豹 进气歧管 | 10 | — | [7281-080001](https://hyxautoparts.com/p/aj813415-jaguar-intake-manifold) |
+| `06E133109AR` | 7281-130001 | Audi | 奥迪 进气歧管 | 10 | 265.0 | [7281-130001](https://hyxautoparts.com/p/06e133109ar-audi-intake-manifold) |
+| `06E133110AF` | 7281-140001 | Audi | 奥迪 进气歧管 | 10 | 265.0 | [7281-140001](https://hyxautoparts.com/p/06e133110af-audi-intake-manifold) |
+| `AJ813415` | 7281-080001 | Jaguar | 捷豹 进气歧管 | 10 | 890.0 | [7281-080001](https://hyxautoparts.com/p/aj813415-jaguar-intake-manifold) |
+| `LR085939` | 7281-080001 | Jaguar | 捷豹 进气歧管 | 10 | 890.0 | [7281-080001](https://hyxautoparts.com/p/aj813415-jaguar-intake-manifold) |

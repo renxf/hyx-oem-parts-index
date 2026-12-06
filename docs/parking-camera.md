@@ -215,7 +215,7 @@
 | `JL7T-19J220-DC` | 2FD021 | Ford / Lincoln | 探险者 前 | 10 | 85 | [2FD021](https://hyxautoparts.com/p/jl7t-19j220-dc-ford-lincoln-parking-reverse-camera) |
 | `JL7T-19J220-DD` | 2FD021 | Ford / Lincoln | 探险者 前 | 10 | 85 | [2FD021](https://hyxautoparts.com/p/jl7t-19j220-dc-ford-lincoln-parking-reverse-camera) |
 | `JL7Z-19G490-A` | 2FD035 | Ford / Lincoln | 2018-2021领航员 | 10 | 85 | [2FD035](https://hyxautoparts.com/p/jl7z-19g490-a-ford-lincoln-parking-reverse-camera) |
-| `JL7Z-19G490-B` | 2FD104 | Ford / Lincoln | 林肯 后 | 10 | 85 | [2FD104](https://hyxautoparts.com/p/jl7z-19g490-b-ford-lincoln-parking-reverse-camera) |
+| `JL7Z-19G490-B` | 2FD104 | Ford / Lincoln | 林肯 后 | 10 | 220.0 | [2FD104](https://hyxautoparts.com/p/jl7z-19g490-b-ford-lincoln-parking-reverse-camera) |
 | `JL7Z-19G490-C` | 2FD035 | Ford / Lincoln | 2018-2021领航员 | 10 | 85 | [2FD035](https://hyxautoparts.com/p/jl7z-19g490-a-ford-lincoln-parking-reverse-camera) |
 | `JL7Z-19G490-D` | 2FD035 | Ford / Lincoln | 2018-2021领航员 | 10 | 85 | [2FD035](https://hyxautoparts.com/p/jl7z-19g490-a-ford-lincoln-parking-reverse-camera) |
 | `JX7Z-19G490-G` | 2FD088 | Ford / Lincoln | 19福克斯 | 10 | 85 | [2FD088](https://hyxautoparts.com/p/jx7z-19g490-g-ford-lincoln-parking-reverse-camera) |

@@ -34,7 +34,7 @@
 | `95766-B1100` | 2XD127 | Hyundai / Kia | 伊兰特 | 10 | 135 | [2XD127](https://hyxautoparts.com/p/95766-b1100-hyundai-kia-tailgate-handle-camera) |
 | `95766-D4100` | 2XD107 | Hyundai / Kia | 15-18K5 远舰 | 10 | 135 | [2XD107](https://hyxautoparts.com/p/95766-d4100-hyundai-kia-tailgate-handle-camera) |
 | `95766-F0200` | 2XD038 | Hyundai / Kia | 17伊朗特 | 10 | 135 | [2XD038](https://hyxautoparts.com/p/95766-f0200-hyundai-kia-tailgate-handle-camera) |
-| `99240-D9000` | 2XD061 | Hyundai / Kia | 起亚20-22智跑 | 10 | 135 | [2XD061](https://hyxautoparts.com/p/99240-d9000-hyundai-kia-tailgate-handle-camera) |
+| `99240-D9000` | 2XD061 | Hyundai / Kia | 起亚20-22智跑 | 10 | 130.0 | [2XD061](https://hyxautoparts.com/p/99240-d9000-hyundai-kia-tailgate-handle-camera) |
 | `99240-F1100` | 2XD056 | Hyundai / Kia | 起亚智跑 带尾门拉手 | 10 | 135 | [2XD056](https://hyxautoparts.com/p/99240-f1100-hyundai-kia-tailgate-handle-camera) |
 | `99240-M6000` | 2XD055 | Hyundai / Kia | 起亚 2019-2021福克斯 | 10 | 135 | [2XD055](https://hyxautoparts.com/p/99240-m6000-hyundai-kia-tailgate-handle-camera) |
 | `99241-K0000` | 2XD051 | Hyundai / Kia | 20-22起亚 | 10 | 135 | [2XD051](https://hyxautoparts.com/p/99241-k0000-hyundai-kia-tailgate-handle-camera) |

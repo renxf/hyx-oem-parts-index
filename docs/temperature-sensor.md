@@ -10,4 +10,4 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `16138485646` | 7303-100001 | BMW | 宝马 温度传感器 泄漏诊断模块 | 10 | — | [7303-100001](https://hyxautoparts.com/p/16138485646-bmw-temperature-sensor) |
 | `BM5T8B506AB` | 7303-080001 | Ford | 福特 温度传感器 空调/座舱 | 10 | — | [7303-080001](https://hyxautoparts.com/p/bm5t8b506ab-ford-temperature-sensor) |
-| `G1B519C734AA` | 7303-090001 | Ford | 福特 温度传感器 车外空气 | 10 | — | [7303-090001](https://hyxautoparts.com/p/g1b519c734aa-ford-temperature-sensor) |
+| `G1B519C734AA` | 7303-090001 | Ford | 福特 温度传感器 车外空气 | 10 | 159.0 | [7303-090001](https://hyxautoparts.com/p/g1b519c734aa-ford-temperature-sensor) |

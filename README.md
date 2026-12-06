@@ -28,11 +28,11 @@ Use it to: look up an OE number → confirm the matching SKU and factory code �
 | 唯一 OE 件号 / Unique OEM part numbers | 1277 |
 | 在售 SKU / Listed SKUs | 604 |
 | OE ↔ SKU 对照关系 / OE-to-SKU rows | 1452 |
-| 产品线 / Product lines | 15 |
+| 产品线 / Product lines | 16 |
 | 最低起订量 / MOQ | 10 pcs (可混批 / mixed SKU allowed) |
 | 出口 / Export | 30+ countries · DDP / FOB / EXW · 海运 / 空运 / 快递 |
 | 响应 / Response | 询盘 2 小时内回复报价单 / quote within 2 hours |
-| 数据更新 / Data updated | 2026-11-30 |
+| 数据更新 / Data updated | 2026-12-06 |
 
 ## 怎么用 / How to use
 
@@ -57,7 +57,8 @@ Use it to: look up an OE number → confirm the matching SKU and factory code �
 | 变速箱油滤网 / Transmission Filter | 9 | 10 | [https://hyxautoparts.com/category/transmission-filter](https://hyxautoparts.com/category/transmission-filter) | [docs/transmission-filter.md](docs/transmission-filter.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/transmission-filter.html) |
 | 机油滤清器 / Oil Filter | 1 | 1 | [https://hyxautoparts.com/category/oil-filter](https://hyxautoparts.com/category/oil-filter) | [docs/oil-filter.md](docs/oil-filter.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/oil-filter.html) |
 | 后油封盖 / Rear Engine Cover | 1 | 1 | [https://hyxautoparts.com/category/rear-engine-cover](https://hyxautoparts.com/category/rear-engine-cover) | [docs/rear-engine-cover.md](docs/rear-engine-cover.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/rear-engine-cover.html) |
-| 电池线 / Battery Cable | 18 | 17 | [https://hyxautoparts.com/category/battery-cable](https://hyxautoparts.com/category/battery-cable) | [docs/battery-cable.md](docs/battery-cable.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/battery-cable.html) |
+| 电池线 / Battery Cable | 16 | 15 | [https://hyxautoparts.com/category/battery-cable](https://hyxautoparts.com/category/battery-cable) | [docs/battery-cable.md](docs/battery-cable.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/battery-cable.html) |
+| 蓄电池电流传感器 / Battery Current Sensor | 2 | 2 | [https://hyxautoparts.com/category/battery-current-sensor](https://hyxautoparts.com/category/battery-current-sensor) | [docs/battery-current-sensor.md](docs/battery-current-sensor.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/battery-current-sensor.html) |
 | 温度传感器 / Temperature Sensor | 3 | 3 | [https://hyxautoparts.com/category/temperature-sensor](https://hyxautoparts.com/category/temperature-sensor) | [docs/temperature-sensor.md](docs/temperature-sensor.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/temperature-sensor.html) |
 | ABS轮速传感器 / ABS Wheel Speed Sensor | 1 | 1 | [https://hyxautoparts.com/category/abs-wheel-speed-sensor](https://hyxautoparts.com/category/abs-wheel-speed-sensor) | [docs/abs-wheel-speed-sensor.md](docs/abs-wheel-speed-sensor.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/abs-wheel-speed-sensor.html) |
 | 气囊线圈 / Airbag Clock Spring | 1 | 1 | [https://hyxautoparts.com/category/airbag-clock-spring](https://hyxautoparts.com/category/airbag-clock-spring) | [docs/airbag-clock-spring.md](docs/airbag-clock-spring.md) · [网页版](https://renxf.github.io/hyx-oem-parts-index/category/airbag-clock-spring.html) |
@@ -74,6 +75,7 @@ Use it to: look up an OE number → confirm the matching SKU and factory code �
 - **机油滤清器 / Oil Filter** — 关键词: 机油滤清器、机油滤芯、机滤、机油滤清器总成、发动机机油滤清器 / oil filter, engine oil filter, oil filter assembly, engine oil filter element
 - **后油封盖 / Rear Engine Cover** — 关键词: 后油封盖、后发动机盖、后油封盖总成、发动机后盖、后盖油封 / rear engine cover, rear oil seal cover, engine rear cover, rear cover with main seal
 - **电池线 / Battery Cable** — 关键词: 电池线、蓄电池线、电池正负极线、电瓶连接线、蓄电池极桩线、电池线束、电池电流传感器线 / battery cable, battery terminal cable, battery positive negative cable, battery cable assembly, battery current sensor cable
+- **蓄电池电流传感器 / Battery Current Sensor** — 关键词: 蓄电池电流传感器、电池电流传感器、电瓶电流传感器、蓄电池传感器、IBS 电流传感器、电池监控传感器 / battery current sensor, IBS sensor, battery current sensor assy, battery monitoring sensor, charging current sensor
 - **温度传感器 / Temperature Sensor** — 关键词: 温度传感器、感温探头、水温传感器、空调温度传感器、空气温度传感器、车内温度传感器 / temperature sensor, coolant temp sensor, cabin temperature sensor, air temperature sensor, temp sensor
 - **ABS轮速传感器 / ABS Wheel Speed Sensor** — 关键词: ABS轮速传感器、轮速传感器、ABS传感器、轮速感应器、前轴轮速传感器 / abs wheel speed sensor, abs sensor, wheel speed sensor, front axle abs speed sensor
 - **气囊线圈 / Airbag Clock Spring** — 关键词: 气囊线圈、气囊螺旋电缆、方向盘游丝、时钟弹簧、气囊时钟弹簧、方向盘气囊线圈 / airbag clock spring, spiral clock spring, steering wheel clock spring, airbag coil, spiral cable
@@ -156,4 +158,4 @@ Use it to: look up an OE number → confirm the matching SKU and factory code �
 
 ---
 
-<sub>本仓库由 [hyxautoparts.com](https://hyxautoparts.com) 自动生成 · 2026-11-30</sub>
+<sub>本仓库由 [hyxautoparts.com](https://hyxautoparts.com) 自动生成 · 2026-12-06</sub>

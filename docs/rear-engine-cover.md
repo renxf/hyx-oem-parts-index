@@ -8,4 +8,4 @@
 
 | OE 号 | 工厂号 | 品牌 | 车型 | MOQ | 参考价 CNY | 产品页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `12705663` | 7901-006000 | Cadillac / Chevrolet | 凯迪拉克/雪佛兰 后油封盖 | 10 | — | [7901-006000](https://hyxautoparts.com/p/12705663-cadillac-chevrolet-rear-engine-cover) |
+| `12705663` | 7901-006000 | Cadillac / Chevrolet | 凯迪拉克/雪佛兰 后油封盖 | 10 | 99.0 | [7901-006000](https://hyxautoparts.com/p/12705663-cadillac-chevrolet-rear-engine-cover) |

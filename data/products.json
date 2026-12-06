@@ -1222,9 +1222,9 @@
   "category": "handle-cam",
   "moq": 10,
   "page": "p/99240-d9000-hyundai-kia-tailgate-handle-camera",
-  "price_ref": 135,
-  "price_valid_from": "2026-11-13",
-  "price_note": "2026-11-13 按品类统一定价 ¥135 CNY(尾门拉手摄像头),MOQ 10 件"
+  "price_ref": 130.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥130 CNY(件号 99240-D9000;批次 page-072;1688标题 99240-D9000适用于起亚Sportage20-22款倒车摄像头后视停车辅助摄) [覆盖原 ¥135]"
  },
  {
   "sn": 34,
@@ -7778,9 +7778,9 @@
   ],
   "moq": 10,
   "page": "p/jl7z-19g490-b-ford-lincoln-parking-reverse-camera",
-  "price_ref": 85,
-  "price_valid_from": "2026-11-13",
-  "price_note": "2026-11-13 按品类统一定价 ¥85 CNY(倒车/驻车摄像头),MOQ 10 件"
+  "price_ref": 220.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥220 CNY(件号 JL7Z-19G490-B;T1-OE精确;1688标题 JL7Z-19G490B 倒车雷达摄像头 适用于福特飞行家20/领航员17) ← 原按品类统一定价 ¥85"
  },
  {
   "factory": "2FD105",
@@ -23411,7 +23411,10 @@
   "fitment_group": "FG-image1.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/96473698-buick-valve-cover"
+  "page": "p/96473698-buick-valve-cover",
+  "price_ref": 86.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥86 CNY(件号 96473698;批次 2026-10-23_31;1688标题 96473698 96415423适用别克凯越1.6L 气门室罩盖)"
  },
  {
   "row": 3,
@@ -23449,7 +23452,10 @@
   "fitment_group": "FG-image1.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/92062396-buick-valve-cover"
+  "page": "p/92062396-buick-valve-cover",
+  "price_ref": 98.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥98 CNY(件号 92062396;批次 2026-10-23_31;1688标题 92062396 适用 别克凯越1.8L 雪佛兰老景程2.0L发动机气门室盖)"
  },
  {
   "row": 4,
@@ -23487,7 +23493,10 @@
   "fitment_group": "FG-image4.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/1s7g-6k272-ae-ford-valve-cover"
+  "page": "p/1s7g-6k272-ae-ford-valve-cover",
+  "price_ref": 125.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥125 CNY(件号 1S7G-6K272-AE;批次 2026-09-29;1688标题 1S7G6K272AE 1S7G-6M293BM 1S7G-6K272AE适用福特发动机气门室盖)"
  },
  {
   "row": 5,
@@ -23526,7 +23535,10 @@
   "fitment_group": "FG-image5.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/5s6g-6m293ak-ford-valve-cover"
+  "page": "p/5s6g-6m293ak-ford-valve-cover",
+  "price_ref": 100.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥100 CNY(件号 5S6G-6M293AK;批次 2026-09-29;1688标题 5S6G-6M293AK工厂直销适用福特福克斯09-11 气门室盖)"
  },
  {
   "row": 6,
@@ -23564,7 +23576,10 @@
   "fitment_group": "FG-image23.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/4m5g-6k272-he-ford-valve-cover"
+  "page": "p/4m5g-6k272-he-ford-valve-cover",
+  "price_ref": 100.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥100 CNY(件号 4M5G-6K272-HE;批次 2026-09-29;1688标题 4M5G-6K272HE 适用沃尔沃 福特福克斯 气门室盖 30758079)"
  },
  {
   "row": 7,
@@ -23756,7 +23771,10 @@
   "fitment_group": "FG-image24.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/l502-10-210c-mazda-valve-cover"
+  "page": "p/l502-10-210c-mazda-valve-cover",
+  "price_ref": 138.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥138 CNY(件号 L502-10-210C;批次 2026-09-29;1688标题 L50210210E 适用马自达 气门室盖 L502-10-210C)"
  },
  {
   "row": 12,
@@ -23794,7 +23812,10 @@
   "fitment_group": "FG-image11.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/93335438-buick-valve-cover"
+  "page": "p/93335438-buick-valve-cover",
+  "price_ref": 49.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥49 CNY(件号 93335438;批次 2026-09-29;1688标题 93335438 适用于通用汽车雪佛兰/别克/新赛欧 发动机气门室盖)"
  },
  {
   "row": 13,
@@ -23950,7 +23971,10 @@
   "fitment_group": "FG-image2.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/55573746-buick-valve-cover"
+  "page": "p/55573746-buick-valve-cover",
+  "price_ref": 98.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥98 CNY(件号 55573746;批次 2026-11-02_12-01;1688标题 55573746 适用于 雪佛兰 科鲁兹 气门室盖总成)"
  },
  {
   "row": 17,
@@ -23989,7 +24013,10 @@
   "fitment_group": "FG-image3.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/92068243-buick-valve-cover"
+  "page": "p/92068243-buick-valve-cover",
+  "price_ref": 116.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥116 CNY(件号 92068243;批次 2026-11-02_12-01;1688标题 92068243 气门室盖适用于Buick Regal,OE:92068243)"
  },
  {
   "row": 18,
@@ -24030,7 +24057,10 @@
    "标致 气门室盖 · OE 11127646555"
   ],
   "stock_status": "out_of_stock",
-  "page": "p/v759886280-peugeot-valve-cover"
+  "page": "p/v759886280-peugeot-valve-cover",
+  "price_ref": 145.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥145 CNY(件号 V759886280;批次 page-034;1688标题 适用标致雪铁龙汽缸盖0248G2 0248Q2 0248.Q2 气门室盖V759886280)"
  },
  {
   "row": 19,
@@ -24109,7 +24139,10 @@
   "fitment_group": "FG-image9.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/31319643-volvo-valve-cover"
+  "page": "p/31319643-volvo-valve-cover",
+  "price_ref": 110.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥110 CNY(件号 31319643;批次 2026-11-02_12-01;1688标题 31319643 适配沃尔沃S60 S80 V60 XC60 XC70发动机气门室盖)"
  },
  {
   "row": 21,
@@ -24148,7 +24181,10 @@
   "fitment_count": 1,
   "fitment_models": [],
   "stock_status": "out_of_stock",
-  "page": "p/271-010-1730-mercedes-benz-valve-cover"
+  "page": "p/271-010-1730-mercedes-benz-valve-cover",
+  "price_ref": 170.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥170 CNY(件号 271 010 1730;批次 page-033;1688标题 适用奔驰 N271 发动机气门室盖 A2710101730 A271 010 1730)"
  },
  {
   "row": 22,
@@ -24187,7 +24223,10 @@
   "fitment_group": "FG-image15.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/bc1q-6k271-aa-ford-valve-cover"
+  "page": "p/bc1q-6k271-aa-ford-valve-cover",
+  "price_ref": 170.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥170 CNY(件号 BC1Q-6K271-AA;批次 page-074;1688标题 BC1Q-6K271AA 适用福特发动机罩 汽车 气门室盖  6C1Q-6K271CE)"
  },
  {
   "row": 23,
@@ -24345,7 +24384,10 @@
    "福特 气门室盖 · OE CJ5E-6K271-BF-B"
   ],
   "stock_status": "out_of_stock",
-  "page": "p/bb5e-6k-271-a-ford-valve-cover"
+  "page": "p/bb5e-6k-271-a-ford-valve-cover",
+  "price_ref": 145.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥145 CNY(件号 BB5E-6K-271-A;批次 page-034;1688标题 适用路虎揽胜极光款 汽车发动机汽缸盖气门室盖LR070360 LR056035)"
  },
  {
   "row": 27,
@@ -24383,7 +24425,10 @@
   "fitment_group": "FG-image21.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/bk2q-6k271-ak-ford-valve-cover"
+  "page": "p/bk2q-6k271-ak-ford-valve-cover",
+  "price_ref": 175.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥175 CNY(件号 BK2Q-6K271-AK;批次 page-083;1688标题 BK2Q-6K271AK 1858445 适用福特雪铁龙标致2.2 V348  气门室罩盖)"
  },
  {
   "row": 28,
@@ -24422,7 +24467,10 @@
   "fitment_group": "FG-image6.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/lr074623-land-rover-valve-cover"
+  "page": "p/lr074623-land-rover-valve-cover",
+  "price_ref": 290.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥290 CNY(件号 LR074623;批次 page-080;1688标题 LR105956 LR105957 气门室盖 LR074623 LR074624适用路虎揽胜)"
  },
  {
   "row": 29,
@@ -24462,7 +24510,10 @@
   "fitment_group": "FG-image5.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/lr074624-land-rover-valve-cover"
+  "page": "p/lr074624-land-rover-valve-cover",
+  "price_ref": 290.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥290 CNY(件号 LR074624;批次 page-080;1688标题 LR105956 LR105957 气门室盖 LR074623 LR074624适用路虎揽胜)"
  },
  {
   "row": 30,
@@ -24654,7 +24705,10 @@
   "fitment_group": "FG-image17.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-471p-audi-valve-cover"
+  "page": "p/06e-103-471p-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 471P;批次 2026-09-30;1688标题 06E103471P适用于奥迪 Q7新款卡宴3.0 左侧气门室盖 06E103472N)"
  },
  {
   "row": 35,
@@ -24692,7 +24746,10 @@
   "fitment_group": "FG-image16.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-472n-audi-valve-cover"
+  "page": "p/06e-103-472n-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 472N;批次 2026-09-30;1688标题 06E103471P适用于奥迪 Q7新款卡宴3.0 左侧气门室盖 06E103472N)"
  },
  {
   "row": 36,
@@ -24731,7 +24788,10 @@
   "fitment_group": "FG-image19.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06d103469j-audi-valve-cover"
+  "page": "p/06d103469j-audi-valve-cover",
+  "price_ref": 145.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥145 CNY(件号 06D103469J;批次 page-079;1688标题 06D103469N 06D103469J 适用奥迪A6 A4 2.0 发动机气门室盖)"
  },
  {
   "row": 37,
@@ -24769,7 +24829,10 @@
   "fitment_group": "FG-image15.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-471s-audi-valve-cover"
+  "page": "p/06e-103-471s-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 471S;批次 page-079;1688标题 06E103471S 06E103472Q 适用奥迪老款Q7 卡宴3.0途锐气门室盖)"
  },
  {
   "row": 38,
@@ -24807,7 +24870,10 @@
   "fitment_group": "FG-image14.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-472q-audi-valve-cover"
+  "page": "p/06e-103-472q-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 472Q;批次 page-079;1688标题 06E103471S 06E103472Q 适用奥迪老款Q7 卡宴3.0途锐气门室盖)"
  },
  {
   "row": 39,
@@ -24847,7 +24913,10 @@
   "fitment_models": [
    "奥迪 气门室盖 车型 Q7 3.6 · OE 03H 103429H"
   ],
-  "page": "p/03h-103429l-audi-valve-cover"
+  "page": "p/03h-103429l-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 03H 103429L;批次 page-079;1688标题 03H103429L 03H103429B 03H103429C 03H103429D 适用Q7 3.6 气门)"
  },
  {
   "row": 40,
@@ -24925,7 +24994,10 @@
   "fitment_group": "FG-image14.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-471g-audi-valve-cover"
+  "page": "p/06e-103-471g-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 471G;批次 2026-11-02_12-01;1688标题 06E103472L 适用于奥迪Q7 2.4 右气门室盖 06E103471G)"
  },
  {
   "row": 42,
@@ -24963,7 +25035,10 @@
   "fitment_group": "FG-image13.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/06e-103-472l-audi-valve-cover"
+  "page": "p/06e-103-472l-audi-valve-cover",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 06E 103 472L;批次 2026-11-02_12-01;1688标题 06E103472L 适用于奥迪Q7 2.4 右气门室盖 06E103471G)"
  },
  {
   "row": 43,
@@ -25002,7 +25077,10 @@
   "fitment_group": "FG-image20.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/32140004-volvo-valve-cover"
+  "page": "p/32140004-volvo-valve-cover",
+  "price_ref": 100.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥100 CNY(件号 32140004;批次 page-079;1688标题 32140004 31670210适用沃尔沃 气门室盖 31430923)"
  },
  {
   "row": 44,
@@ -25040,7 +25118,10 @@
   "fitment_group": "FG-image17.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/25192208-buick-valve-cover"
+  "page": "p/25192208-buick-valve-cover",
+  "price_ref": 115.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥115 CNY(件号 25192208;批次 2026-11-02_12-01;1688标题 25192208适用别克雪佛兰 国外版凯越1.6 气门室盖)"
  },
  {
   "row": 45,
@@ -25078,7 +25159,10 @@
   "fitment_group": "FG-image11.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/059103470as-audi-valve-cover"
+  "page": "p/059103470as-audi-valve-cover",
+  "price_ref": 210.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥210 CNY(件号 059103470AS;批次 2026-09-29;1688标题 059103470AS 059103469BD气门室盖 适用奥迪A6 A4 Q5 11-16款)"
  },
  {
   "row": 46,
@@ -25116,7 +25200,10 @@
   "fitment_group": "FG-image12.png",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/059103469bd-audi-valve-cover"
+  "page": "p/059103469bd-audi-valve-cover",
+  "price_ref": 210.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥210 CNY(件号 059103469BD;批次 2026-09-29;1688标题 059103470AS 059103469BD气门室盖 适用奥迪A6 A4 Q5 11-16款)"
  },
  {
   "row": 47,
@@ -25154,7 +25241,10 @@
   "fitment_group": "FG-image18.jpeg",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/31480754-volvo-valve-cover"
+  "page": "p/31480754-volvo-valve-cover",
+  "price_ref": 95.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥95 CNY(件号 31480754;批次 2026-11-02_12-01;1688标题 31480754 适用沃尔沃S60 V60 S90L废气阀油罩气门室盖)"
  },
  {
   "row": 48,
@@ -25199,7 +25289,10 @@
     "https://www.almix.eu/p/nty-engine-cover-daewoo-lanos-1-3-1-5-1997-tacuma-1-8-2001-96181319"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 48.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥48 CNY(件号 96181319;批次 2026-11-02_12-01;1688标题 96181319 气门室盖 适用于 欧宝 大宇)"
  },
  {
   "row": 49,
@@ -25244,7 +25337,10 @@
     "https://www.almix.eu/p/nty-engine-cover-opel-astra-j-1-6cdti-2013-astra-k-1-6cdti-2015-crossland-x-1-6cdti-2017-insignia-a-1-6cdti-2015-insignia-b-and-others-55598449"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 220.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥220 CNY(件号 55598449;批次 page-080;1688标题 55598449 适用欧宝 1.6 CDTI 柴油 气门室盖带55598448废气阀)"
  },
  {
   "row": 50,
@@ -25290,7 +25386,10 @@
     "https://germaxparts.com/land-rover-part/inlet-manifold-aj200-2-0l-diesel-lr085939-aj813415-g4d39424bb-gl2742-gj0715"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 890.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥890 CNY(件号 AJ813415;批次 page-080;1688标题 LR085939 AJ813415适用路虎捷豹AJ200 进气歧管带电机)"
  },
  {
   "row": 51,
@@ -25335,7 +25434,10 @@
     "https://www.almix.eu/p/nty-intake-module-and-others-left-lower-part-audi-a4-s4-2007-a5-a5-cabrio-s5-2007-a6-s6-2011-a7-2010-a8-s8-2010-q5-2012-q7-2010-motory-3-0tfsi-06e133109af"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 265.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥265 CNY(件号 06E133109AR;批次 2026-09-29;1688标题 06E133109AR 06E133110AF 适用奥迪 A6 A7 Q5 3.0 左右进气歧管)"
  },
  {
   "row": 52,
@@ -25380,7 +25482,10 @@
     "https://www.almix.eu/p/nty-intake-module-and-others-right-lower-part-audi-a4-s4-2007-a5-a5-cabrio-s5-2007-a6-s6-2011-a7-2010-a8-s8-2010-q5-2012-q7-2010-motory-3-0tfsi-06e133110af"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 265.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥265 CNY(件号 06E133110AF;批次 2026-09-29;1688标题 06E133109AR 06E133110AF 适用奥迪 A6 A7 Q5 3.0 左右进气歧管)"
  },
  {
   "row": 53,
@@ -25425,7 +25530,10 @@
     "https://www.almix.eu/p/nty-engine-cover-land-rover-discovery-iii-2-7tdv6-2005-discovery-iv-2-7tdv6-2010-range-rover-sport-2-7tdv6-2005-left-side-lr032723"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 260.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥260 CNY(件号 LR032723;批次 page-080;1688标题 LR032723  LR032724适用于路虎路虎揽胜2.7L左右气门室盖 LR16819)"
  },
  {
   "row": 54,
@@ -25470,7 +25578,10 @@
     "https://www.almix.eu/p/nty-engine-cover-land-rover-discovery-iii-2-7tdv6-2005-discovery-iv-2-7tdv6-2010-range-rover-sport-2-7tdv6-2005-right-side-lr032724"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 260.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥260 CNY(件号 LR032724;批次 page-080;1688标题 LR032723  LR032724适用于路虎路虎揽胜2.7L左右气门室盖 LR16819)"
  },
  {
   "row": 2,
@@ -25509,7 +25620,10 @@
   "fitment_group": "FG-noimg-row2",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/7252703707-mercedes-benz-transmission-oil-pan"
+  "page": "p/7252703707-mercedes-benz-transmission-oil-pan",
+  "price_ref": 90.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥90 CNY(件号 7252703707;批次 page-083;1688标题 7252703707适用奔驰 9速波箱油底壳滤网 7252708704)"
  },
  {
   "row": 3,
@@ -25549,7 +25663,10 @@
   "fitment_group": "FG-noimg-row3",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/a7252703114-mercedes-benz-transmission-oil-pan"
+  "page": "p/a7252703114-mercedes-benz-transmission-oil-pan",
+  "price_ref": 108.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥108 CNY(件号 A7252703114;批次 2026-11-02_12-01;1688标题 A7252703114 波箱油底壳 适用奔驰725 9速新款)"
  },
  {
   "row": 4,
@@ -25589,7 +25706,10 @@
   "fitment_group": "FG-noimg-row4",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/24117571217-bmw-transmission-oil-pan"
+  "page": "p/24117571217-bmw-transmission-oil-pan",
+  "price_ref": 86.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥86 CNY(件号 24117571217;批次 2026-11-02_12-01;1688标题 24117571217 宝马8速变速箱油底壳 适用X3 X5 X6 3系5系7系)"
  },
  {
   "row": 5,
@@ -25628,7 +25748,10 @@
   "fitment_group": "FG-noimg-row5",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/24117571227-land-rover-transmission-oil-pan"
+  "page": "p/24117571227-land-rover-transmission-oil-pan",
+  "price_ref": 85.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥85 CNY(件号 24117571227;批次 page-083;1688标题 24117571227 适用宝马 6HP26Z 汽车6速变速箱油底壳 24152333903)"
  },
  {
   "row": 6,
@@ -25667,7 +25790,10 @@
   "fitment_group": "FG-noimg-row6",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/9g132102500-porsche-transmission-oil-pan"
+  "page": "p/9g132102500-porsche-transmission-oil-pan",
+  "price_ref": 115.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥115 CNY(件号 9G132102500;批次 2026-11-02_12-01;1688标题 9G132102500 适用保时捷 变速箱油底壳 1079120804)"
  },
  {
   "row": 7,
@@ -25706,7 +25832,10 @@
   "fitment_group": "FG-noimg-row7",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/24118632189-bmw-transmission-oil-pan"
+  "page": "p/24118632189-bmw-transmission-oil-pan",
+  "price_ref": 125.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥125 CNY(件号 24118632189;批次 page-083;1688标题 24118632189 适用宝马 油电混动 变速箱油底壳)"
  },
  {
   "row": 8,
@@ -25746,7 +25875,10 @@
   "fitment_group": "FG-noimg-row8",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/0d5398009-audi-transmission-oil-pan"
+  "page": "p/0d5398009-audi-transmission-oil-pan",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 0D5398009;批次 page-083;1688标题 0D5398009 1103298006适用奥迪Q7 S4 A4 A5/变速箱油底壳)"
  },
  {
   "row": 9,
@@ -25787,7 +25919,10 @@
   "fitment_group": "FG-noimg-row9",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/0d5398009a-audi-transmission-oil-pan"
+  "page": "p/0d5398009a-audi-transmission-oil-pan",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 0D5398009A;批次 2026-09-30;1688标题 0D5398009A 110329809适用奥迪 A4 变速箱油底壳)"
  },
  {
   "row": 10,
@@ -25826,7 +25961,10 @@
   "fitment_group": "FG-noimg-row10",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/0d5398009b-audi-transmission-oil-pan"
+  "page": "p/0d5398009b-audi-transmission-oil-pan",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 0D5398009B;批次 page-083;1688标题 0D5321465 0D5398009B 0D5398010 适用奥迪大众 变速箱油底壳)"
  },
  {
   "row": 11,
@@ -25865,7 +26003,10 @@
   "fitment_group": "FG-noimg-row11",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/0d5398009c-audi-transmission-oil-pan"
+  "page": "p/0d5398009c-audi-transmission-oil-pan",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 0D5398009C;批次 page-083;1688标题 0D5398009C 工厂直销适用奥迪Q7 S4 A4变速箱油底壳)"
  },
  {
   "row": 12,
@@ -25904,7 +26045,10 @@
   "fitment_group": "FG-noimg-row12",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/a7252701518-mercedes-benz-transmission-oil-pan"
+  "page": "p/a7252701518-mercedes-benz-transmission-oil-pan",
+  "price_ref": 120.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥120 CNY(件号 A7252701518;批次 page-083;1688标题 A7252701518 适用奔驰C-CLA E220 波箱油底壳)"
  },
  {
   "row": 13,
@@ -25944,7 +26088,10 @@
   "fitment_group": "FG-noimg-row13",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/a2222772800-mercedes-benz-transmission-filter"
+  "page": "p/a2222772800-mercedes-benz-transmission-filter",
+  "price_ref": 21.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥21 CNY(件号 A2222772800;批次 page-088;1688标题 A2222772800 A2222772000 通用 适用奔驰 波箱油格滤网)"
  },
  {
   "row": 14,
@@ -26027,7 +26174,10 @@
   "fitment_group": "FG-noimg-row15",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/l1mz7a098a-ford-transmission-filter"
+  "page": "p/l1mz7a098a-ford-transmission-filter",
+  "price_ref": 45.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥45 CNY(件号 L1MZ7A098A;批次 page-082;1688标题 HL3Z-7A098A 适用于福特 自动变速箱过滤器 L1MZ7A098A)"
  },
  {
   "row": 16,
@@ -26066,7 +26216,10 @@
   "fitment_group": "FG-noimg-row16",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/24294355-cadillac-chevrolet-transmission-filter"
+  "page": "p/24294355-cadillac-chevrolet-transmission-filter",
+  "price_ref": 45.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥45 CNY(件号 24294355;批次 2026-11-02_12-01;1688标题 24294355 24290800 适用凯迪拉克/雪佛兰 波箱滤网)"
  },
  {
   "row": 17,
@@ -26144,7 +26297,10 @@
   "fitment_group": "FG-noimg-row18",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/2122770295-mercedes-benz-transmission-filter"
+  "page": "p/2122770295-mercedes-benz-transmission-filter",
+  "price_ref": 46.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥46 CNY(件号 2122770295;批次 2026-11-02_12-01;1688标题 2122770295 适用于奔驰W212 W222 变速箱滤网波箱油格)"
  },
  {
   "row": 19,
@@ -26191,7 +26347,10 @@
   "fitment_group": "FG-noimg-row19",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/a1402770095-mercedes-benz-transmission-filter"
+  "page": "p/a1402770095-mercedes-benz-transmission-filter",
+  "price_ref": 25.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥25 CNY(件号 A1402770095;批次 page-033;1688标题 适用奔驰C级E级S级 变速箱滤网 1402770095 140 277 0095) [覆盖原 ¥55]"
  },
  {
   "row": 20,
@@ -26231,7 +26390,10 @@
   "fitment_group": "FG-noimg-row20",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/12705663-cadillac-chevrolet-rear-engine-cover"
+  "page": "p/12705663-cadillac-chevrolet-rear-engine-cover",
+  "price_ref": 99.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥99 CNY(件号 12705663;批次 2026-11-02_12-01;1688标题 12705663 时规盖密封套件 适用凯迪拉克 雪佛兰)"
  },
  {
   "row": 21,
@@ -26270,7 +26432,10 @@
   "fitment_group": "FG-noimg-row21",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/35303-bz020-toyota-transmission-filter"
+  "page": "p/35303-bz020-toyota-transmission-filter",
+  "price_ref": 28.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥28 CNY(件号 35303-BZ020;批次 2026-11-02_12-01;1688标题 35303-BZ020 波箱滤网 适用丰田VELOZ/雅力士/威驰)"
  },
  {
   "row": 22,
@@ -26310,7 +26475,10 @@
   "fitment_group": "FG-noimg-row22",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/35303-b1010-toyota-transmission-filter"
+  "page": "p/35303-b1010-toyota-transmission-filter",
+  "price_ref": 28.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥28 CNY(件号 35303-B1010;批次 2026-11-02_12-01;1688标题 35303-B1010 适用丰田大发 波箱滤网)"
  },
  {
   "row": 23,
@@ -26392,7 +26560,10 @@
     "https://rlsensor.com/productdetail/AV6N10C679GB%20battery%20sensor%20AV6N10C679BG%20for%20Ford%20accessories%20battery%20sensor.html"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 125.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥125 CNY(件号 AV6N-10C679BC;批次 page-035;1688标题 适用福特 电瓶电池线 6PK013442901 AV6Z10C679P AV6N10C679BC)"
  },
  {
   "row": 3,
@@ -26512,7 +26683,10 @@
     "https://globalparts.co.uk"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 125.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥125 CNY(件号 AV6N-10C679BC;批次 page-035;1688标题 适用福特 电瓶电池线 6PK013442901 AV6Z10C679P AV6N10C679BC)"
  },
  {
   "row": 6,
@@ -26658,9 +26832,9 @@
   "oe": "LR038721",
   "size": "",
   "weight": "100G",
-  "name_zh": "路虎 电池线",
-  "name_en": "Land Rover Battery Cable",
-  "name": "路虎 电池线",
+  "name_zh": "路虎 蓄电池电流传感器",
+  "name_en": "Land Rover Battery Current Sensor",
+  "name": "路虎 蓄电池电流传感器",
   "fitment": "路虎",
   "model": "路虎",
   "series": "Land Rover",
@@ -26673,7 +26847,7 @@
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
-  "category": "battery-cable",
+  "category": "battery-current-sensor",
   "fitment_group": "FG-noimg-row9",
   "fitment_count": 1,
   "fitment_models": [],
@@ -26684,7 +26858,10 @@
     "https://www.autohausaz.de"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 115.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥115 CNY(件号 LR038721;批次 page-080;1688标题 LR038721 LR026038 C2Z16597   适用路虎 捷豹 蓄电池传感器)"
  },
  {
   "row": 10,
@@ -26709,8 +26886,10 @@
   "series": "SAIC GM",
   "region": "Asian",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "us-b3/sn587_1.jpg",
+  "images": [
+   "us-b3/sn587_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26718,7 +26897,14 @@
   "fitment_group": "FG-noimg-row10",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/26694525-saic-gm-battery-cable"
+  "page": "p/26694525-saic-gm-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://china.alibaba.com/product-detail/26694525.html"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 11,
@@ -26764,7 +26950,10 @@
     "https://globalparts.co.uk"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 125.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥125 CNY(件号 DS7T-10C652-AC;批次 2026-09-29;1688标题 DS7Z10C679A DS7T-10C652-AC适用福特 蒙迪欧 电瓶电池传感器)"
  },
  {
   "row": 12,
@@ -26808,7 +26997,10 @@
     "https://oembimmerparts.com/products/bmw-negative-battery-cable-oem-61219302358"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 190.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥190 CNY(件号 61219302358;批次 2026-09-29;1688标题 61219302358 61219302356 适用宝马5系6系7系 电瓶负极线)"
  },
  {
   "row": 13,
@@ -26833,8 +27025,10 @@
   "series": "Mercedes-Benz",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "us-b3/sn590_1.jpg",
+  "images": [
+   "us-b3/sn590_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26842,7 +27036,17 @@
   "fitment_group": "FG-noimg-row13",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/a2215420718-mercedes-benz-battery-cable"
+  "page": "p/a2215420718-mercedes-benz-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.amazon.com/dp/B07DHC1Q5D"
+   ],
+   "note": "外网同款产品图"
+  },
+  "price_ref": 196.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥196 CNY(件号 A2215420718;批次 page-069;1688标题 A2215420718 适用奔驰梅赛德斯电池启停传感器 带线缆 2215420718)"
  },
  {
   "row": 14,
@@ -26885,7 +27089,10 @@
     "https://globalparts.co.uk"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 190.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥190 CNY(件号 A0009052702;批次 page-074;1688标题 A0009052702 A1665420218 A0009050054  适用奔驰 电瓶电池线)"
  },
  {
   "row": 15,
@@ -26910,8 +27117,10 @@
   "series": "Land Rover",
   "region": "European",
   "moq": 10,
-  "image": "",
-  "images": [],
+  "image": "us-b3/sn592_1.jpg",
+  "images": [
+   "us-b3/sn592_1.jpg"
+  ],
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
@@ -26919,7 +27128,14 @@
   "fitment_group": "FG-noimg-row15",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/lr048601-land-rover-battery-cable"
+  "page": "p/lr048601-land-rover-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.amazon.com/dp/B07DHBHXHH"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 16,
@@ -26980,9 +27196,9 @@
   "oe": "288500V020",
   "size": "",
   "weight": "150G",
-  "name_zh": "丰田 电池线",
-  "name_en": "Toyota Battery Cable",
-  "name": "丰田 电池线",
+  "name_zh": "丰田 蓄电池电流传感器",
+  "name_en": "Toyota Battery Current Sensor",
+  "name": "丰田 蓄电池电流传感器",
   "fitment": "丰田",
   "model": "丰田",
   "series": "Toyota",
@@ -26995,7 +27211,7 @@
   "image_status": "missing",
   "all_images": [],
   "image_count": 0,
-  "category": "battery-cable",
+  "category": "battery-current-sensor",
   "fitment_group": "FG-noimg-row17",
   "fitment_count": 1,
   "fitment_models": [],
@@ -27006,7 +27222,10 @@
     "https://rlsensor.com"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 100.0,
+  "price_valid_from": "2026-12-02",
+  "price_note": "2026-12-02 1688店内价 ¥100 CNY(件号 288500V020;批次 page-033;1688标题 288500V020 全新现货适用丰田 卡罗拉凯美瑞 本田思域 电流传感器)"
  },
  {
   "row": 18,
@@ -27076,7 +27295,14 @@
   "fitment_group": "FG-noimg-row19",
   "fitment_count": 1,
   "fitment_models": [],
-  "page": "p/kl3t10c652aa-ford-battery-cable"
+  "page": "p/kl3t10c652aa-ford-battery-cable",
+  "image_source": {
+   "fetched_at": "2026-11-24",
+   "pages": [
+    "https://www.alibaba.com/product-detail/KL3T-10C652-AA.html"
+   ],
+   "note": "外网同款产品图"
+  }
  },
  {
   "row": 20,
@@ -27210,7 +27436,10 @@
     "https://kakaautoparts.com.au/products/sensor-ford-focus-20112020-16l"
    ],
    "note": "外网同款产品图"
-  }
+  },
+  "price_ref": 159.0,
+  "price_valid_from": "2026-12-01",
+  "price_note": "2026-12-01 1688店内价 ¥159 CNY(件号 G1B519C734AA;批次 2026-09-28;1688标题 适用于福特福克斯汽车 传感器 G1B5-19C734AA)"
  },
  {
   "row": 23,
